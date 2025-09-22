@@ -1,0 +1,2 @@
+-- create a sample placement user and a student (passwords hashed later via API)
+-- You can sign up via /auth/signup instead of SQL seeds.
